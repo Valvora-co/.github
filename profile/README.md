@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Valvora-co/.github/main/profile/banner.svg" alt="Valvora: draw a circuit, run it, see what moves" width="100%">
+  <img src="https://raw.githubusercontent.com/Valvora-co/.github/main/profile/banner-2.svg" alt="Valvora: draw a circuit, run it, see what moves" width="100%">
 </p>
 
 <p align="center">
