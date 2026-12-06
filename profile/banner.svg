@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 360" width="1280" height="360" role="img" aria-label="Valvora: circuit simulator for pneumatics, hydraulics and electrics">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B0B12"/><stop offset="1" stop-color="#15133A"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.82" cy="0.45" r="0.55">
+      <stop offset="0" stop-color="#3D38FF" stop-opacity="0.55"/><stop offset="1" stop-color="#3D38FF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#7B77FF" stop-opacity="0"/><stop offset="0.5" stop-color="#7B77FF" stop-opacity="0.9"/><stop offset="1" stop-color="#7B77FF" stop-opacity="0.35"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#fff" stroke-opacity="0.045"/>
+    </pattern>
+  </defs>
+  <rect width="1280" height="360" fill="url(#bg)"/>
+  <rect width="1280" height="360" fill="url(#grid)"/>
+  <rect width="1280" height="360" fill="url(#glow)"/>
+
+  <!-- circuit: supply, 5/2 valve, double-acting cylinder -->
+  <g fill="none" stroke="url(#line)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M640 250H760V180"/>
+    <path d="M760 180V120H900"/>
+    <path d="M760 250H1010V120"/>
+    <path d="M1010 120H1060"/>
+  </g>
+  <g fill="none" stroke="#F4F4F5" stroke-opacity="0.85" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <!-- valve: two squares with arrows -->
+    <rect x="900" y="150" width="74" height="74" rx="4"/>
+    <rect x="974" y="150" width="74" height="74" rx="4"/>
+    <path d="M918 206V168M914 176l4-8 4 8" />
+    <path d="M992 168l38 38M1022 206h8v-8"/>
+    <!-- cylinder -->
+    <rect x="1080" y="90" width="150" height="60" rx="6"/>
+    <path d="M1150 90V150"/>
+    <path d="M1150 120H1200M1200 108V132"/>
+    <path d="M1230 120H1262"/>
+  </g>
+  <!-- animated flow dot -->
+  <circle r="5" fill="#7B77FF">
+    <animateMotion dur="3.6s" repeatCount="indefinite" path="M640 250H760V180V120H900"/>
+  </circle>
+  <circle cx="640" cy="250" r="6" fill="#3D38FF" stroke="#F4F4F5" stroke-opacity="0.8" stroke-width="2"/>
+
+  <!-- lockup -->
+  <g transform="translate(72 84) scale(0.64)">
+    <g transform="translate(0 22)"><g transform="scale(0.8)"><rect width="120" height="120" rx="27" fill="#3D38FF"/><circle cx="60" cy="60" r="36" fill="none" stroke="#fff" stroke-width="9"/><path d="M60 43 76 72H44Z" fill="#fff"/></g></g>
+    <g transform="translate(130 0)"><g fill="none" stroke="#F4F4F5" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"><path d="M6 40 28 100 50 40"/><circle cx="98" cy="70" r="30"/><path d="M128 40V100"/><path d="M152 6V100"/><path d="M174 40 196 100 218 40"/><circle cx="266" cy="70" r="30" stroke="#7B77FF"/><path d="M320 40V100M320 66Q322 42 348 42"/><circle cx="392" cy="70" r="30"/><path d="M422 40V100"/></g><path d="M266 55 279 79H253Z" fill="#7B77FF"/></g>
+  </g>
+  <text x="72" y="206" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="30" font-weight="600" fill="#F4F4F5">Draw a circuit. Run it. See what moves.</text>
+  <text x="72" y="246" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" fill="#A1A1C5">Pneumatic, hydraulic and electrical circuit simulation</text>
+  <text x="72" y="272" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" fill="#A1A1C5">for the classroom and the workshop. Desktop and browser.</text>
+  <g font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#C9C8FF">
+    <rect x="72" y="300" width="86" height="28" rx="14" fill="#3D38FF" fill-opacity="0.28" stroke="#7B77FF" stroke-opacity="0.6"/><text x="115" y="319" text-anchor="middle">Rust</text>
+    <rect x="168" y="300" width="116" height="28" rx="14" fill="#3D38FF" fill-opacity="0.28" stroke="#7B77FF" stroke-opacity="0.6"/><text x="226" y="319" text-anchor="middle">WebAssembly</text>
+    <rect x="294" y="300" width="86" height="28" rx="14" fill="#3D38FF" fill-opacity="0.28" stroke="#7B77FF" stroke-opacity="0.6"/><text x="337" y="319" text-anchor="middle">Plugins</text>
+  </g>
+</svg>

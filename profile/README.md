@@ -1,14 +1,26 @@
-# Valvora
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Valvora-co/.github/main/profile/banner.svg" alt="Valvora: draw a circuit, run it, see what moves" width="100%">
+</p>
 
-A cross-platform simulator for pneumatic, hydraulic and electrical circuits, for the classroom and the workshop.
+<p align="center">
+  <a href="https://valvora.co"><b>valvora.co</b></a> &nbsp;·&nbsp;
+  <a href="https://app.valvora.co"><b>Open the app</b></a> &nbsp;·&nbsp;
+  <a href="https://plugins.valvora.co"><b>Plugin catalogue</b></a>
+</p>
 
-Draw a circuit, run it, and see what moves, on the desktop or in the browser.
+## What it is
 
-- Website: [valvora.co](https://valvora.co)
+Valvora simulates pneumatic, hydraulic and electrical circuits. Draw a circuit, press run, and watch cylinders extend, pressures settle and relays switch. It runs on the desktop and in the browser, from the same Rust code.
 
-## Plugins
+- **For the classroom:** sequences, cascades and ladder logic show what they do, step by step.
+- **For the workshop:** real part catalogues, honest physics, and exports your tools can read.
+- **Extensible:** parts, catalogues, lessons, models, transforms and drivers come as signed plugins.
 
-Valvora can be extended with parts, catalogs, lessons, models, transforms and drivers.
+## Build on Valvora
 
-- [valvora-plugins](https://github.com/Valvora-co/valvora-plugins): the public catalogue, with submissions and review
-- [valvora-plugin-template](https://github.com/Valvora-co/valvora-plugin-template): start a plugin with `cargo generate Valvora-co/valvora-plugin-template`
+| Repository | What it holds |
+|---|---|
+| [valvora-plugins](https://github.com/Valvora-co/valvora-plugins) | The public catalogue, with submissions and review |
+| [valvora-plugin-template](https://github.com/Valvora-co/valvora-plugin-template) | Start a plugin: `cargo generate Valvora-co/valvora-plugin-template` |
+
+The simulator itself is developed in private.
